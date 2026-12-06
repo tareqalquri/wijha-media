@@ -99,7 +99,7 @@ def git(*args):
     subprocess.run(["git", "-C", MEDIA_REPO, *args], check=True)
 
 
-def push(msg):
+def push(msg, fatal=True):
     git("add", "-A")
     if subprocess.run(["git", "-C", MEDIA_REPO, "diff", "--cached", "--quiet"]).returncode == 0:
         return
@@ -108,7 +108,9 @@ def push(msg):
         if subprocess.run(["git", "-C", MEDIA_REPO, "push", "-q", "origin", "HEAD"]).returncode == 0:
             return
         time.sleep(2 ** (i + 1))
-    die("git push to media repo failed")
+    if fatal:
+        die("git push to media repo failed")
+    print("WARNING: git push to media repo failed; published.json is only local", file=sys.stderr)
 
 
 # ---------- staging ----------
@@ -229,7 +231,9 @@ def publish(plan, day, slot, urls=None):
     st[key] = {"media_id": mid, "permalink": info.get("permalink"), "at": info.get("timestamp"), "id": s.get("id")}
     save_state(st)
     cleanup(day, slot)
-    push(f"published {key}")
+    man = load_json(os.path.join(MEDIA_REPO, "staged.json")); man.pop(key, None)
+    save_json(os.path.join(MEDIA_REPO, "staged.json"), man)
+    push(f"published {key}", fatal=False)
     print("PUBLISHED", key, info.get("permalink"))
 
 
