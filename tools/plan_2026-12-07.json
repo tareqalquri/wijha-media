@@ -1,56 +1,152 @@
 {
-  "campaign_dir": "/mnt/project-files/campaign-post-workshop/WIJHA_POST_WORKSHOP_CAMPAIGN",
-  "timezone": "Asia/Muscat",
-  "times": {"carousel": "13:00", "reel": "19:00", "story": "20:30"},
-  "carousel_comment": "التسجيل والدليل التفاعلي بـ3 ريالات عمانية، والرابط في البايو. ولو تبي الرابط على الخاص اكتب: مهتم",
-  "days": {
-    "2026-12-07": {
-      "carousel": {"id": "C1", "dir": "10_CAROUSEL/C1_FiveIdeas", "glob": "Carousel_5Ideas_0*.png",
-        "caption": "٥ أفكار من ورشة «كيف تتفوق في اختباراتك النهائية؟» تقدر تطبقها من اليوم.\nاحفظ المنشور وارجع له وقت المراجعة.\nتسجيل الورشة + الدليل التفاعلي بـ3 ريالات عمانية، والدليل يفيدك حتى في الفصل الثاني. الرابط في البايو."},
-      "reel": {"id": "R2", "video": "06_FINAL_REELS/R2_Real_ReverseSchedule_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R2_ReverseSchedule.png",
-        "caption": "كنت أرتب أيام المراجعة بطريقة يمكن ما توقعتها 👀 هذا مقتطف من الورشة. الشرح الكامل موجود في التسجيل، ومعاه الدليل التفاعلي بـ3 ريالات. الرابط في البايو 💙",
-        "comment": "سبق جربت تبدأ المراجعة من آخر اختبار؟ 👀"},
-      "story": {"id": "S-Day2", "file": "07_STORIES/Story_Day2_R2_Clip_10s.mp4"}
-    },
-    "2026-12-08": {
-      "carousel": {"id": "C2", "dir": "10_CAROUSEL/C2_GoldenDays", "glob": "C2_GoldenDays_0*.png",
-        "caption": "أيام المراجعة قبل الاختبارات مو أيام عادية… هي الفترة الذهبية.\nخل فيها يوم احتياط، وأعط نفسك وقت للنوم، لأن التركيز جزء من المذاكرة.\nخطة الأيام كاملة داخل تسجيل الورشة مع الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."},
-      "reel": {"id": "R3", "video": "06_FINAL_REELS/R3_ConsentCleared_Testimonials_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R3_Testimonials.png",
-        "caption": "بعض رسائل طلبتنا بعد الورشة 💙 وإذا فاتتك، التسجيل الكامل والدليل التفاعلي صاروا متاحين بـ3 ريالات عمانية. الرابط في البايو.",
-        "comment": "إذا حضرت الورشة، إيش أكثر فكرة استفدت منها؟ 💙"},
-      "story": {"id": "S-C", "file": "07_STORIES/Story_C_RealFeedback.png"}
-    },
-    "2026-12-09": {
-      "carousel": {"id": "C3", "dir": "10_CAROUSEL/C3_Backlog", "glob": "C3_Backlog_0*.png",
-        "caption": "التراكم يخوف لما تشوفه كتلة وحدة.\nقسّم كل فصل كبير لمهام صغيرة، كل مهمة لها بداية ونهاية، وشوي شوي يتحول التراكم لإنجاز.\nالطريقة كاملة خطوة بخطوة في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."},
-      "reel": {"id": "R4", "video": "06_FINAL_REELS/R4_Animation_ExamJourney_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R4_ExamJourney.png",
-        "caption": "من أول يوم مراجعة إلى آخر اختبار 📚 جهزنا لك تسجيل الورشة مع دليل تفاعلي وفيديوهات أنيميشن، تقدر ترجع له حتى في الفصل الثاني. الباقة بـ3 ريالات عمانية فقط. الرابط في البايو 💙",
-        "comment": "أرسل المقطع لزميلك اللي يستعد للاختبارات 💙"},
-      "story": {"id": "S-D", "file": "07_STORIES/Story_D_SecondSemester.png"}
-    },
-    "2026-12-10": {
-      "carousel": {"id": "C4", "dir": "10_CAROUSEL/C4_CloseTheBook", "glob": "C4_CloseTheBook_0*.png",
-        "caption": "القراية لحالها ما تكفي.\nسكّر الكتاب وقول التعريف من ذاكرتك، وبعدها حل كل أسئلة الوحدة قبل ما تنتقل للي بعدها.\nكيف تذاكر كل مادة، تلقاه في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."},
-      "reel": {"id": "R5", "video": "06_FINAL_REELS/R5_Real_DifficultQuestion_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R5_DifficultQuestion.png",
-        "caption": "وقف معك سؤال في الاختبار؟ لا تخليه ياخذ وقت الورقة كلها 👀 هذي طريقة العلامات اللي كنت أستخدمها ( ؟ ! ★ ). باقي الطريقة كاملة في تسجيل الورشة، ومعاه الدليل التفاعلي بـ3 ريالات عمانية. الرابط في البايو 💙",
-        "comment": "إيش تسوي عادة لما يوقفك سؤال؟ 👀 (وتأكد دائمًا من تعليمات الاختبار في مدرستك)"},
-      "story": {"id": "S-B", "file": "07_STORIES/Story_B_WhatYouLearn.png"}
-    },
-    "2026-12-11": {
-      "carousel": {"id": "C5", "dir": "10_CAROUSEL/C5_InTheHall", "glob": "C5_InTheHall_0*.png",
-        "caption": "أول دقيقتين بهدوء، المسودة إذا علقت، والمراجعة قبل التسليم.\nثلاث عادات صغيرة داخل القاعة ممكن تفرق في درجتك.\nكل خطوات القاعة في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."},
-      "reel": {"id": "R6", "video": "06_FINAL_REELS/R6_Animation_UnitToPaper_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R6_UnitToPaper.png",
-        "caption": "خلصت الوحدة وحسيت إنك فهمتها؟ حلو 👌 بس الاختبار الكامل ما يقول لك السؤال من أي وحدة. في تسجيل الورشة نشرح كيف تنتقل من مذاكرة الوحدات إلى محاكاة الاختبار الحقيقي، ومعك الدليل التفاعلي كمرجع. التسجيل والدليل بـ3 ريالات عمانية. الرابط في البايو 💙",
-        "comment": "أرسلها لربيعك اللي يذاكر الحين وحدة وحدة 📚"},
-      "story": {"id": "S-A", "file": "07_STORIES/Story_A_Launch_RecordingAvailable.png"}
-    },
-    "2026-12-12": {
-      "carousel": {"id": "C6", "dir": "10_CAROUSEL/C6_AfterTheExam", "glob": "C6_AfterTheExam_0*.png",
-        "caption": "اللي صار في الاختبار خلاص صار.\nاطلع بهدوء، لا تدخل نقاشات الأجوبة، وركز على اللي جاي، عندك مواد ثانية تعوض فيها.\nمن أول يوم مراجعة لين آخر اختبار: تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."},
-      "reel": {"id": "R1", "video": "06_FINAL_REELS/R1_Animation_TooLate_9x16.mp4", "cover": "08_COVER_FRAMES/Cover_R1_TooLate.png",
-        "caption": "فاتتك ورشة «كيف تتفوق في اختباراتك النهائية؟» 💙 التسجيل الكامل صار متاح مع الدليل التفاعلي بـ3 ريالات عمانية. تقدر تتعلم وتراجع في الوقت اللي يناسبك، والدليل يبقى معك حتى الفصل الثاني. 🔗 الرابط في البايو.",
-        "comment": "إيش أكثر شي متعبك الحين: التراكم أو الجدول؟ 👀 التسجيل + الدليل موجودين في الرابط بالبايو 💙"},
-      "story": {"id": "S-A2", "file": "07_STORIES/Story_A2_Poll_Backlog.png", "note": "poll sticker cannot be added by API"}
-    }
+ "campaign_dir": "/mnt/project-files/campaign-post-workshop/WIJHA_POST_WORKSHOP_CAMPAIGN",
+ "timezone": "Asia/Muscat",
+ "times": {
+  "reel": "16:57",
+  "carousel": "17:27",
+  "story": "17:57",
+  "story2": "18:27"
+ },
+ "carousel_comment": "التسجيل والدليل التفاعلي بـ3 ريالات عمانية، والرابط في البايو. ولو تبي الرابط على الخاص اكتب: مهتم",
+ "days": {
+  "2026-12-07": {
+   "carousel": {
+    "id": "C1",
+    "dir": "10_CAROUSEL/C1_FiveIdeas",
+    "glob": "Carousel_5Ideas_0*.png",
+    "caption": "٥ أفكار من ورشة «كيف تتفوق في اختباراتك النهائية؟» تقدر تطبقها من اليوم.\nاحفظ المنشور وارجع له وقت المراجعة.\nتسجيل الورشة + الدليل التفاعلي بـ3 ريالات عمانية، والدليل يفيدك حتى في الفصل الثاني. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R2",
+    "video": "06_FINAL_REELS/R2_Real_ReverseSchedule_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R2_ReverseSchedule.png",
+    "caption": "كنت أرتب أيام المراجعة بطريقة يمكن ما توقعتها 👀 هذا مقتطف من الورشة. الشرح الكامل موجود في التسجيل، ومعاه الدليل التفاعلي بـ3 ريالات. الرابط في البايو 💙",
+    "comment": "سبق جربت تبدأ المراجعة من آخر اختبار؟ 👀"
+   },
+   "story": {
+    "id": "S-Day2",
+    "file": "07_STORIES/Story_Day2_R2_Clip_10s.mp4"
+   },
+   "story2": {
+    "id": "C1-teaser",
+    "file": "10_CAROUSEL/C1_FiveIdeas/Carousel_5Ideas_01.png"
+   }
+  },
+  "2026-12-08": {
+   "carousel": {
+    "id": "C2",
+    "dir": "10_CAROUSEL/C2_GoldenDays",
+    "glob": "C2_GoldenDays_0*.png",
+    "caption": "أيام المراجعة قبل الاختبارات مو أيام عادية… هي الفترة الذهبية.\nخل فيها يوم احتياط، وأعط نفسك وقت للنوم، لأن التركيز جزء من المذاكرة.\nخطة الأيام كاملة داخل تسجيل الورشة مع الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R3",
+    "video": "06_FINAL_REELS/R3_ConsentCleared_Testimonials_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R3_Testimonials.png",
+    "caption": "بعض رسائل طلبتنا بعد الورشة 💙 وإذا فاتتك، التسجيل الكامل والدليل التفاعلي صاروا متاحين بـ3 ريالات عمانية. الرابط في البايو.",
+    "comment": "إذا حضرت الورشة، إيش أكثر فكرة استفدت منها؟ 💙"
+   },
+   "story": {
+    "id": "S-C",
+    "file": "07_STORIES/Story_C_RealFeedback.png"
+   },
+   "story2": {
+    "id": "C2-teaser",
+    "file": "10_CAROUSEL/C2_GoldenDays/C2_GoldenDays_01.png"
+   }
+  },
+  "2026-12-09": {
+   "carousel": {
+    "id": "C3",
+    "dir": "10_CAROUSEL/C3_Backlog",
+    "glob": "C3_Backlog_0*.png",
+    "caption": "التراكم يخوف لما تشوفه كتلة وحدة.\nقسّم كل فصل كبير لمهام صغيرة، كل مهمة لها بداية ونهاية، وشوي شوي يتحول التراكم لإنجاز.\nالطريقة كاملة خطوة بخطوة في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R4",
+    "video": "06_FINAL_REELS/R4_Animation_ExamJourney_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R4_ExamJourney.png",
+    "caption": "من أول يوم مراجعة إلى آخر اختبار 📚 جهزنا لك تسجيل الورشة مع دليل تفاعلي وفيديوهات أنيميشن، تقدر ترجع له حتى في الفصل الثاني. الباقة بـ3 ريالات عمانية فقط. الرابط في البايو 💙",
+    "comment": "أرسل المقطع لزميلك اللي يستعد للاختبارات 💙"
+   },
+   "story": {
+    "id": "S-D",
+    "file": "07_STORIES/Story_D_SecondSemester.png"
+   },
+   "story2": {
+    "id": "C3-teaser",
+    "file": "10_CAROUSEL/C3_Backlog/C3_Backlog_01.png"
+   }
+  },
+  "2026-12-10": {
+   "carousel": {
+    "id": "C4",
+    "dir": "10_CAROUSEL/C4_CloseTheBook",
+    "glob": "C4_CloseTheBook_0*.png",
+    "caption": "القراية لحالها ما تكفي.\nسكّر الكتاب وقول التعريف من ذاكرتك، وبعدها حل كل أسئلة الوحدة قبل ما تنتقل للي بعدها.\nكيف تذاكر كل مادة، تلقاه في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R5",
+    "video": "06_FINAL_REELS/R5_Real_DifficultQuestion_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R5_DifficultQuestion.png",
+    "caption": "وقف معك سؤال في الاختبار؟ لا تخليه ياخذ وقت الورقة كلها 👀 هذي طريقة العلامات اللي كنت أستخدمها ( ؟ ! ★ ). باقي الطريقة كاملة في تسجيل الورشة، ومعاه الدليل التفاعلي بـ3 ريالات عمانية. الرابط في البايو 💙",
+    "comment": "إيش تسوي عادة لما يوقفك سؤال؟ 👀 (وتأكد دائمًا من تعليمات الاختبار في مدرستك)"
+   },
+   "story": {
+    "id": "S-B",
+    "file": "07_STORIES/Story_B_WhatYouLearn.png"
+   },
+   "story2": {
+    "id": "C4-teaser",
+    "file": "10_CAROUSEL/C4_CloseTheBook/C4_CloseTheBook_01.png"
+   }
+  },
+  "2026-12-11": {
+   "carousel": {
+    "id": "C5",
+    "dir": "10_CAROUSEL/C5_InTheHall",
+    "glob": "C5_InTheHall_0*.png",
+    "caption": "أول دقيقتين بهدوء، المسودة إذا علقت، والمراجعة قبل التسليم.\nثلاث عادات صغيرة داخل القاعة ممكن تفرق في درجتك.\nكل خطوات القاعة في تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R6",
+    "video": "06_FINAL_REELS/R6_Animation_UnitToPaper_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R6_UnitToPaper.png",
+    "caption": "خلصت الوحدة وحسيت إنك فهمتها؟ حلو 👌 بس الاختبار الكامل ما يقول لك السؤال من أي وحدة. في تسجيل الورشة نشرح كيف تنتقل من مذاكرة الوحدات إلى محاكاة الاختبار الحقيقي، ومعك الدليل التفاعلي كمرجع. التسجيل والدليل بـ3 ريالات عمانية. الرابط في البايو 💙",
+    "comment": "أرسلها لربيعك اللي يذاكر الحين وحدة وحدة 📚"
+   },
+   "story": {
+    "id": "S-A",
+    "file": "07_STORIES/Story_A_Launch_RecordingAvailable.png"
+   },
+   "story2": {
+    "id": "C5-teaser",
+    "file": "10_CAROUSEL/C5_InTheHall/C5_InTheHall_01.png"
+   }
+  },
+  "2026-12-12": {
+   "carousel": {
+    "id": "C6",
+    "dir": "10_CAROUSEL/C6_AfterTheExam",
+    "glob": "C6_AfterTheExam_0*.png",
+    "caption": "اللي صار في الاختبار خلاص صار.\nاطلع بهدوء، لا تدخل نقاشات الأجوبة، وركز على اللي جاي، عندك مواد ثانية تعوض فيها.\nمن أول يوم مراجعة لين آخر اختبار: تسجيل الورشة + الدليل التفاعلي، بـ3 ريالات عمانية. الرابط في البايو."
+   },
+   "reel": {
+    "id": "R1",
+    "video": "06_FINAL_REELS/R1_Animation_TooLate_9x16.mp4",
+    "cover": "08_COVER_FRAMES/Cover_R1_TooLate.png",
+    "caption": "فاتتك ورشة «كيف تتفوق في اختباراتك النهائية؟» 💙 التسجيل الكامل صار متاح مع الدليل التفاعلي بـ3 ريالات عمانية. تقدر تتعلم وتراجع في الوقت اللي يناسبك، والدليل يبقى معك حتى الفصل الثاني. 🔗 الرابط في البايو.",
+    "comment": "إيش أكثر شي متعبك الحين: التراكم أو الجدول؟ 👀 التسجيل + الدليل موجودين في الرابط بالبايو 💙"
+   },
+   "story": {
+    "id": "S-A2",
+    "file": "07_STORIES/Story_A2_Poll_Backlog.png",
+    "note": "poll sticker cannot be added by API"
+   },
+   "story2": {
+    "id": "C6-teaser",
+    "file": "10_CAROUSEL/C6_AfterTheExam/C6_AfterTheExam_01.png"
+   }
   }
+ }
 }

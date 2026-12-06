@@ -12,7 +12,7 @@ Commands
   run     <plan> <day> <slot>   stage then publish (what a scheduled run calls)
   refresh                       refresh the long-lived token (prints the new one's expiry only)
 
-Slots: carousel | reel | story. Idempotent: a slot already in published.json is skipped.
+Slots: carousel | reel | story | story2 (carousel teaser story). Idempotent: a slot already in published.json is skipped.
 
 Env
   INSTAGRAM_ACCESS_TOKEN   required for API calls
@@ -132,7 +132,7 @@ def slot_files(plan, day, slot):
         return [(p, f"{tag}_{i+1:02d}.jpg") for i, p in enumerate(srcs)]
     if slot == "reel":
         return [(os.path.join(root, s["video"]), f"{tag}.mp4"), (os.path.join(root, s["cover"]), f"{tag}_cover.jpg")]
-    if slot == "story":
+    if slot.startswith("story"):
         src = os.path.join(root, s["file"])
         ext = ".mp4" if src.endswith(".mp4") else ".jpg"
         return [(src, f"{tag}{ext}")]
