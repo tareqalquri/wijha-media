@@ -5,7 +5,8 @@
   "reel": "16:57",
   "carousel": "17:27",
   "story": "17:57",
-  "story2": "18:27"
+  "story2": "18:27",
+  "story3": "19:57"
  },
  "carousel_comment": "التسجيل والدليل التفاعلي بـ3 ريالات عمانية، والرابط في البايو. ولو تبي الرابط على الخاص اكتب: مهتم",
  "days": {
@@ -30,6 +31,10 @@
    "story2": {
     "id": "C1-teaser",
     "file": "10_CAROUSEL/C1_FiveIdeas/Carousel_5Ideas_01.png"
+   },
+   "story3": {
+    "id": "WA1",
+    "file": "07_STORIES/Story_WhatsApp_1.png"
    }
   },
   "2026-12-08": {
@@ -53,6 +58,10 @@
    "story2": {
     "id": "C2-teaser",
     "file": "10_CAROUSEL/C2_GoldenDays/C2_GoldenDays_01.png"
+   },
+   "story3": {
+    "id": "WA2",
+    "file": "07_STORIES/Story_WhatsApp_2.png"
    }
   },
   "2026-12-09": {
@@ -76,6 +85,10 @@
    "story2": {
     "id": "C3-teaser",
     "file": "10_CAROUSEL/C3_Backlog/C3_Backlog_01.png"
+   },
+   "story3": {
+    "id": "WA3",
+    "file": "07_STORIES/Story_WhatsApp_3.png"
    }
   },
   "2026-12-10": {
@@ -99,6 +112,10 @@
    "story2": {
     "id": "C4-teaser",
     "file": "10_CAROUSEL/C4_CloseTheBook/C4_CloseTheBook_01.png"
+   },
+   "story3": {
+    "id": "WA1",
+    "file": "07_STORIES/Story_WhatsApp_1.png"
    }
   },
   "2026-12-11": {
@@ -122,6 +139,10 @@
    "story2": {
     "id": "C5-teaser",
     "file": "10_CAROUSEL/C5_InTheHall/C5_InTheHall_01.png"
+   },
+   "story3": {
+    "id": "WA2",
+    "file": "07_STORIES/Story_WhatsApp_2.png"
    }
   },
   "2026-12-12": {
@@ -146,6 +167,10 @@
    "story2": {
     "id": "C6-teaser",
     "file": "10_CAROUSEL/C6_AfterTheExam/C6_AfterTheExam_01.png"
+   },
+   "story3": {
+    "id": "WA3",
+    "file": "07_STORIES/Story_WhatsApp_3.png"
    }
   }
  }
