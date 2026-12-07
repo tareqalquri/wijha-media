@@ -164,8 +164,13 @@ def stage(plan, day, slot):
 
 def cleanup(day, slot):
     """Remove the slot's files from the public repo after publishing."""
-    for p in glob.glob(os.path.join(MEDIA_REPO, "m", f"{day}_{slot}*")):
-        os.remove(p)
+    # Delete exactly the files staged for this key (never a prefix match:
+    # "story" must not catch story2/story3).
+    urls = load_json(os.path.join(MEDIA_REPO, "staged.json")).get(f"{day}:{slot}") or []
+    for u in urls:
+        p = os.path.join(MEDIA_REPO, "m", u.rsplit("/", 1)[-1])
+        if os.path.exists(p):
+            os.remove(p)
 
 
 # ---------- publishing ----------
