@@ -31,8 +31,8 @@
   "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_carousel_05.jpg"
  ],
  "2026-12-10:reel": [
-  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_reel.mp4",
-  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_reel_cover.jpg"
+  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_reel_r7.mp4",
+  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_reel_r7_cover.jpg"
  ],
  "2026-12-10:story": [
   "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-10_story.jpg"
@@ -103,5 +103,9 @@
  ],
  "2026-12-09:story": [
   "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-09_story_wa2.jpg"
+ ],
+ "2026-12-11:reel": [
+  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-11_reel_r8.mp4",
+  "https://raw.githubusercontent.com/tareqalquri/wijha-media/main/m/2026-12-11_reel_r8_cover.jpg"
  ]
 }
